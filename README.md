@@ -30,7 +30,6 @@ Quatre journées de capture ont été utilisées :
 - 3,47 M de lignes brutes, 80 features par flux réseau, 8 classes
 - Déséquilibre extrême : environ 2,7 M de flux Benign contre seulement 53 lignes de SQL Injection
 
-> **Le dataset n'est pas inclus dans ce dépôt** (fichiers trop volumineux). Téléchargez les quatre fichiers ci-dessus depuis le lien officiel et placez-les dans le même dossier que le notebook.
 
 ## Méthodologie
 
